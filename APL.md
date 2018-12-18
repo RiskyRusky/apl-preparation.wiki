@@ -1,15 +1,15 @@
 
-# Språk
+### Språk
 C#
 HTML
 CSS
 JavaScript
 SQLormLite
 
-# Ramverk
+### Ramverk
 Bootstrap
 Vue.js
 
-# Program
+### Program
 Visual Studio
 Powershell
