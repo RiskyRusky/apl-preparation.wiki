@@ -1,0 +1,1 @@
+Använder Bootcamp för att installera windows och andra program på macbooken så att wille vet hur man arbeter med Vue och bootstrap i windows
