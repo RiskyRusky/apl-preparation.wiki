@@ -1,0 +1,1 @@
+använder ett drag and drop plugin till vue
