@@ -1,0 +1,1 @@
+Allmänt jobbat på vue och vue-drag-drop hur man för över information i en drag drop function. och titta på lite olika sätt man kan åste komma dessa egenskaper på ett korrekt sätt
